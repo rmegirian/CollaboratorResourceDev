@@ -1,0 +1,22 @@
+# R / RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# System files
+.DS_Store
+
+# Quarto generated files
+/_site/
+/.quarto/
+/_freeze/
+/docs/
+**/*_files
+
+# Draft files
+/drafts/
+*draft*
+
+# Quarto notebooks
+**/*.quarto_ipynb

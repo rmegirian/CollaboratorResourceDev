@@ -1,0 +1,6 @@
+---
+pagetitle: "Home"
+format:
+  html:
+    toc: false
+---

@@ -1,0 +1,79 @@
+project:
+  type: website
+  output-dir: docs
+
+execute:
+  freeze: auto
+
+website:
+  navbar: 
+    title: "Collaborator Resources Development"
+    right:
+      - href: resources/index.qmd
+        text: "Resources"
+        
+  sidebar:
+    - id: resources-sidebar
+      style: "docked"
+      collapse-level: 1
+      contents:
+        - href: resources/index.qmd
+        
+        - section: "Field Trials & Structured Experiments"
+          contents:
+            
+            - section: "Research Planning & Design"
+              href: resources/field_trials/planning_and_design/index.qmd
+              contents:
+                - text: "Research Objectives, Questions & Hypothesis"
+                  href: resources/field_trials/planning_and_design/research_question/index.qmd
+                - text: "Experimental Design"
+                  href: resources/field_trials/planning_and_design/experimental_design/index.qmd
+                - text: "Sampling Approaches"
+                  href: resources/field_trials/planning_and_design/sampling_approach/index.qmd
+                - text: "Measurement Approaches"
+                  href: resources/field_trials/planning_and_design/measurement_approach/index.qmd
+                - text: "Research Protocols"
+                  href: resources/field_trials/planning_and_design/research_protocol/index.qmd
+                  
+                  
+            - section: "Collecting & Preparing Data"
+              href: resources/field_trials/collecting_and_preparing_data/index.qmd
+              contents:
+                - text: "Data Collection"
+                  href: resources/field_trials/collecting_and_preparing_data/data_collection/index.qmd
+                - text: "Organising Research Data"
+                  href: resources/field_trials/collecting_and_preparing_data/organising_research_data/index.qmd
+                - text: "Preparing for Analysis"
+                  href: resources/field_trials/collecting_and_preparing_data/preparing_analysis_package/index.qmd
+                  
+            - section: "Understanding Analysis Outputs"
+              href: resources/field_trials/analysis_outputs/index.qmd
+              contents:
+                - text: "Exploratory Data Analysis"
+                  href: resources/field_trials/analysis_outputs/exploratory_data_analysis/index.qmd
+                - text: "Understanding Analysis Approaches"
+                  href: resources/field_trials/analysis_outputs/analysis_approaches/index.qmd
+                - text: "Interpreting Statistical Outputs"
+                  href: resources/field_trials/analysis_outputs/statistical_outputs/index.qmd
+        
+        - section: "Collaborating with AAGI"
+          contents:
+          - text: "AAGI Collaboration Plans"
+            href: resources/collaborating_with_AAGI/AAGI_collaboration_plan/index.qmd
+          - text: "Experimental Design Support"
+            href: resources/collaborating_with_AAGI/design_support/index.qmd
+          - text: "Data Analysis Support"
+            href: resources/collaborating_with_AAGI/analysis_support/index.qmd
+                
+                
+        
+  page-footer: 
+    center: "© Analytics for the Australian Grains Industry"
+format:
+  html:
+    linestretch: 1.5
+    theme:
+      light: [cosmo, scss/styles.scss]
+    css: scss/styles.css
+    toc: true

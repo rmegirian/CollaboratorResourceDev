@@ -1,0 +1,28 @@
+---
+title: "Collecting & Preparing Data"
+toc: false
+listing: 
+  - id: data-sections
+    type: grid
+    grid-columns: 3
+    grid-item-align: center
+    contents: 
+      - text: "Data Collection"
+        href: data_collection/index.qmd
+      - text: "Organising Research Data"
+        href: organising_research_data/index.qmd
+      - text: "Preparing an Analysis Package"
+        href: preparing_analysis_package/index.qmd
+      
+    fields: [image,title]
+    sort: "order"
+format: 
+  html: 
+    css: styles.css
+---
+
+This section contains ...
+
+::: {#data-sections}
+:::
+---

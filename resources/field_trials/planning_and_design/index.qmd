@@ -1,0 +1,32 @@
+---
+title: "Planning & Designing Research"
+toc: false
+listing: 
+  - id: planning-and_design-sections
+    type: grid
+    grid-columns: 3
+    grid-item-align: center
+    contents: 
+      - text: "Research Objectives, Questions & Hypothesis"
+        href: research_question/index.qmd
+      - text: "Designing Experiments"
+        href: experimental_design/index.qmd
+      - text: "Sampling Approaches"
+        href: sampling_approach/index.qmd
+      - text: "Measurement Approaches"
+        href: measurement_approach/index.qmd
+      - text: "Research Protocols"
+        href: research_protocol/index.qmd
+      
+    fields: [image,title]
+    sort: "order"
+format: 
+  html: 
+    css: styles.css
+---
+
+This section contains ...
+
+::: {#planning-and-design-sections}
+:::
+---

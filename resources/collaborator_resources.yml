@@ -1,0 +1,20 @@
+  
+- title: Field Trials & Structured Experiments
+  subtitle: some subtitle text..
+  links:
+    - text: Planning & Designing Research 
+      href: field_trials/planning_and_design/index.qmd
+    - text: Collecting & Preparing Data
+      href: field_trials/collecting_and_preparing_data/index.qmd
+    - text: Understanding Analysis Outputs
+      href: field_trials/analysis_outputs/index.qmd
+
+- title: Collaborating With AAGI
+  subtitle: ..
+  links:
+    - text: Analytics Collaboration Plans
+      href: collaborating_with_AAGI/AAGI_collaboration_plan/index.qmd
+    - text: Preparing for Experimental Design Support
+      href: collaborating_with_AAGI/design_support/index.qmd
+    - text: Preparing for Data Analysis Support
+      href: collaborating_with_AAGI/anlaysis_support/index.qmd

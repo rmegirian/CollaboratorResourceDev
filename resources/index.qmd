@@ -1,0 +1,15 @@
+---
+title: "Collaborator Resources"
+subtitle: Resources to support the planning, implementation, analysis, and interpretation of research.
+page-layout: article
+anchor-sections: false
+search: false
+listing:
+  id: collaborator-resource-links
+  template: ../ejs/links.ejs
+  contents: collaborator_resources.yml
+---
+
+::: {#collaborator-resource-links .column-screen-inset-right style="max-width: 850px;"}
+:::
+

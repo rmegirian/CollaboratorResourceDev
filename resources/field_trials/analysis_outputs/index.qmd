@@ -1,0 +1,28 @@
+---
+title: "Understanding Analysis Outputs"
+toc: false
+listing: 
+  - id: outputs-sections
+    type: grid
+    grid-columns: 3
+    grid-item-align: center
+    contents: 
+      - text: "Exploratory Data Analysis"
+        href: exploratory_data_analysis/index.qmd
+      - text: "Analysis Approaches & Methods"
+        href: analysis_approaches/index.qmd
+      - text: "Interpreting Statistical Outputs"
+        href: statistical_outputs/index.qmd
+      
+    fields: [image,title]
+    sort: "order"
+format: 
+  html: 
+    css: styles.css
+---
+
+This section contains ...
+
+::: {#outputs-sections}
+:::
+---
